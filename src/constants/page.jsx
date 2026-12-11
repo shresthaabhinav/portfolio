@@ -85,6 +85,13 @@ const projects = [
     link: "https://github.com/shresthaabhinav/Kitab_Pasal",
     desc: "This is my final year project built using the MERN stack with an integrated AI-based recommendation system using Python",
   },
+  {
+    id: 6,
+    title: "Endeavor Nepal",
+    src: "/project/endeavor.webp",
+    link: "https://www.endeavornepal.com/",
+    desc: "Business website built for Endeavor Nepal Pvt Ltd with modern UI and responsive design.",
+  },
 ];
 
 const experience = [
